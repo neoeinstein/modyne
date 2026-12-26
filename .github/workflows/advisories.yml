@@ -28,5 +28,5 @@ jobs:
           persist-credentials: false
       - uses: taiki-e/install-action@6b1983e84476c97f6b18dcdbcd440e2c7b9cb579 # v2.91.0
         with:
-          tool: cargo-deny@0.20.2
+          tool: cargo-deny@0.22.3
       - run: .github/scripts/deny-report.sh advisories
